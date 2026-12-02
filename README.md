@@ -13,7 +13,7 @@ I’m interested in building practical systems at the intersection of intelligen
 
 ## Featured projects
 
-These portfolio projects are currently in the design and proof-of-concept planning stage. Their repositories document the problem, proposed architecture, methodology, roadmap, and evaluation plan. Implementation and measured results will be added as they are completed.
+The repositories below document five engineering projects across machine learning reliability, cybersecurity, retrieval-augmented generation, federated edge intelligence, and software supply-chain security. Each project outlines its problem domain, system architecture, technical approach, and evaluation methodology.
 
 | Project | Focus | Overview |
 |---|---|---|
