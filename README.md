@@ -13,7 +13,7 @@ I’m interested in building practical systems at the intersection of intelligen
 
 ## Featured projects
 
-The repositories below document five engineering projects across machine learning reliability, cybersecurity, retrieval-augmented generation, federated edge intelligence, and software supply-chain security. Each project outlines its problem domain, system architecture, technical approach, and evaluation methodology.
+The projects below span machine learning reliability, cybersecurity, retrieval-augmented generation, federated edge intelligence, software supply-chain security, acoustic intelligence, and computer vision.
 
 | Project | Focus | Overview |
 |---|---|---|
@@ -22,16 +22,9 @@ The repositories below document five engineering projects across machine learnin
 | [**TRUSTRAG**](https://github.com/vyshnav08/TRUSTRAG) | AI / Retrieval-Augmented Generation | Evidence-grounded answers, citation checks, source-conflict detection, and uncertainty handling. |
 | [**EDGEWISE**](https://github.com/vyshnav08/EDGEWISE) | IoT / Federated learning | Privacy-preserving edge intelligence through simulated federated learning and client-aware aggregation. |
 | [**CODEGUARD**](https://github.com/vyshnav08/CODEGUARD) | Software security | SBOM analysis, dependency-risk prioritisation, and software supply-chain visibility. |
-
-## Earlier project work
-
-These projects reflect earlier areas of exploration and development. Their descriptions distinguish individual development from concepts that were explored as project directions.
-
-| Project | Focus | Overview |
-|---|---|---|
-| **SHOTTRACK** | Acoustic signal processing / Source localisation | Individually developed acoustic event-localisation and multi-shot tracking system. The documented approach includes signal preprocessing, GCC-PHAT time-difference-of-arrival estimation, multilateration, Kalman-based tracking, reliability scoring, and a monitoring dashboard. The project was later handed over for a friend's submission. |
-| **Texture–Color Fusion Camouflage Detection** | Computer vision | Earlier computer-vision project direction combining Lab colour-space saliency with LBP and Gabor texture features to investigate camouflage detection. A later model direction explored LCA-Net and YOLOv8n. |
-| **Digital Twin Smart Aquaponics** | IoT / Digital twins | Earlier IoT project direction focused on a hardware-free aquaponics simulation, with a Streamlit interface and Firebase-backed data handling. |
+| **ACOUSTITRACE** | Acoustic intelligence / AI-ML | Simulation-first industrial acoustic monitoring concept focused on acoustic anomaly localisation, equipment-condition analysis, and multi-sensor signal processing. |
+| **Texture–Color Fusion Camouflage Detection** | Computer vision | Earlier project exploring Lab colour-space saliency with LBP and Gabor texture features; a later direction considered LCA-Net and YOLOv8n. |
+| **Digital Twin Smart Aquaponics** | IoT / Digital twins | Earlier project direction for a hardware-free aquaponics simulation using Streamlit and Firebase. |
 
 ## How I build
 
