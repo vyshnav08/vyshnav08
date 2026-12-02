@@ -22,7 +22,10 @@ The projects below span machine learning reliability, cybersecurity, retrieval-a
 | [**TRUSTRAG**](https://github.com/vyshnav08/TRUSTRAG) | AI / Retrieval-Augmented Generation | Evidence-grounded answers, citation checks, source-conflict detection, and uncertainty handling. |
 | [**EDGEWISE**](https://github.com/vyshnav08/EDGEWISE) | IoT / Federated learning | Privacy-preserving edge intelligence through simulated federated learning and client-aware aggregation. |
 | [**CODEGUARD**](https://github.com/vyshnav08/CODEGUARD) | Software security | SBOM analysis, dependency-risk prioritisation, and software supply-chain visibility. |
-| **ACOUSTITRACE** | Acoustic intelligence / AI-ML | Simulation-first industrial acoustic monitoring concept focused on acoustic anomaly localisation, equipment-condition analysis, and multi-sensor signal processing. |
+| [**ACOUSTITRACE**](https://github.com/vyshnav08/ACOUSTITRACE) | Acoustic intelligence / AI-ML | Acoustic anomaly analysis, source-localisation concepts, and sound-based equipment monitoring. |
+| [**AES-6D-CHAOTIC-IMAGE-ENCRYPTION**](https://github.com/vyshnav08/AES-6D-CHAOTIC-IMAGE-ENCRYPTION) | Cryptography / Image security | Academic exploration of AES-256 and six-dimensional chaotic-system concepts for image encryption. |
+| [**DATE-FRUIT-CLASSIFICATION**](https://github.com/vyshnav08/DATE-FRUIT-CLASSIFICATION) | AI / Computer vision | Date-fruit image classification using CNNs and transfer-learning model families such as MobileNet and ResNet. |
+| [**IOT-HOLTER-HEALTH-MONITOR**](https://github.com/vyshnav08/IOT-HOLTER-HEALTH-MONITOR) | IoT / Embedded systems | Educational prototype exploring physiological signal acquisition, ESP32 connectivity, and remote data monitoring. |
 | **Texture–Color Fusion Camouflage Detection** | Computer vision | Earlier project exploring Lab colour-space saliency with LBP and Gabor texture features; a later direction considered LCA-Net and YOLOv8n. |
 | **Digital Twin Smart Aquaponics** | IoT / Digital twins | Earlier project direction for a hardware-free aquaponics simulation using Streamlit and Firebase. |
 
