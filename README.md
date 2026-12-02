@@ -13,15 +13,15 @@ I’m interested in building practical systems at the intersection of intelligen
 
 ## Featured projects
 
-These are portfolio projects currently in the planning/design stage. Each will be developed as a proof of concept, with its methodology, implementation, experiments, and limitations documented openly.
+These portfolio projects are currently in the design and proof-of-concept planning stage. Their repositories document the problem, proposed architecture, methodology, roadmap, and evaluation plan. Implementation and measured results will be added as they are completed.
 
-| Project | Focus | What it explores |
+| Project | Focus | Overview |
 |---|---|---|
-| **PRISM** | ML reliability / MLOps | Model-quality monitoring, data-drift detection, and reliability-aware release recommendations. |
-| **SENTINEL-FLOW** | Cybersecurity / Network analytics | Behaviour-based analysis of encrypted-traffic metadata and explainable anomaly detection. |
-| **TRUSTRAG** | AI / Retrieval-Augmented Generation | Evidence-grounded answers, citation checks, source-conflict detection, and uncertainty handling. |
-| **EDGEWISE** | IoT / Federated learning | Privacy-preserving edge intelligence through simulated federated learning and client-aware aggregation. |
-| **CODEGUARD** | Software security | Software bill of materials (SBOM) analysis, dependency-risk prioritisation, and supply-chain visibility. |
+| [**PRISM**](https://github.com/vyshnav08/PRISM) | ML reliability / MLOps | Model-quality monitoring, data-drift detection, and reliability-aware release recommendations. |
+| [**SENTINEL-FLOW**](https://github.com/vyshnav08/SENTINEL-FLOW) | Cybersecurity / Network analytics | Behaviour-based analysis of encrypted-traffic metadata and explainable anomaly detection. |
+| [**TRUSTRAG**](https://github.com/vyshnav08/TRUSTRAG) | AI / Retrieval-Augmented Generation | Evidence-grounded answers, citation checks, source-conflict detection, and uncertainty handling. |
+| [**EDGEWISE**](https://github.com/vyshnav08/EDGEWISE) | IoT / Federated learning | Privacy-preserving edge intelligence through simulated federated learning and client-aware aggregation. |
+| [**CODEGUARD**](https://github.com/vyshnav08/CODEGUARD) | Software security | SBOM analysis, dependency-risk prioritisation, and software supply-chain visibility. |
 
 ## How I build
 
